@@ -1,0 +1,269 @@
+@font-face {
+  font-family: Field;
+  src: url("/fonts/DejaVuSans.ttf");
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: #faf8f0;
+  color: #263b30;
+  font:
+    15px/1.55 Field,
+    Arial,
+    sans-serif;
+}
+aside {
+  text-align: center;
+  padding: 7px;
+  background: #223d31;
+  color: #fff2c7;
+  font-size: 12px;
+  letter-spacing: 1px;
+}
+header,
+nav,
+section,
+footer {
+  padding: 18px clamp(18px, 5vw, 80px);
+}
+header,
+.row,
+.tools,
+.links {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+header,
+.row {
+  justify-content: space-between;
+}
+header,
+nav,
+details,
+.line {
+  border-bottom: 1px solid #c8cdbb;
+}
+button,
+select,
+input,
+textarea {
+  font: inherit;
+}
+button {
+  border: 0;
+  border-radius: 5px;
+  padding: 9px 15px;
+  background: #254535;
+  color: white;
+  cursor: pointer;
+}
+button:hover {
+  filter: brightness(1.15);
+}
+button:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+.link,
+.links button,
+nav button,
+.brand,
+.title,
+.picture {
+  background: none;
+  color: inherit;
+}
+.brand {
+  font: bold clamp(22px, 3vw, 40px) Georgia;
+  text-decoration: none;
+  padding: 0;
+}
+.brand i {
+  font-weight: normal;
+}
+nav {
+  display: flex;
+  gap: 8px;
+  overflow: auto;
+  padding-top: 5px;
+  padding-bottom: 5px;
+}
+nav button {
+  white-space: nowrap;
+  text-transform: capitalize;
+  border-bottom: 2px solid transparent;
+  border-radius: 0;
+}
+.current {
+  border-color: #b45c38;
+}
+main {
+  min-height: 70vh;
+}
+.hero {
+  background:
+    linear-gradient(90deg, #183527dd, transparent 85%),
+    url("/images/ridge.png") center/cover;
+  color: white;
+  padding: 52px 6vw;
+}
+.hero h1 {
+  font: normal clamp(50px, 7vw, 92px) / 0.98 Georgia;
+  margin: 14px 0;
+}
+.hero button {
+  background: #efc383;
+  color: #203827;
+}
+.hero p {
+  max-width: 390px;
+}
+small {
+  letter-spacing: 0.1em;
+  font-size: 11px;
+  font-weight: bold;
+}
+h1,
+h2,
+h3 {
+  font-family: Georgia, serif;
+  line-height: 1.12;
+}
+h1 {
+  font-size: 42px;
+}
+h2 {
+  font-size: 31px;
+  margin: 12px 0 22px;
+}
+section {
+  max-width: 1500px;
+  margin: auto;
+  padding-top: 32px;
+  padding-bottom: 40px;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(220px, 100%), 1fr));
+  gap: 24px 18px;
+  margin-top: 25px;
+}
+.card {
+  border-bottom: 1px solid #c8cdbb;
+  padding-bottom: 15px;
+}
+.picture {
+  padding: 0;
+  width: 100%;
+}
+img {
+  width: 100%;
+  display: block;
+  border-radius: 5px;
+}
+.title {
+  font: bold 21px Georgia;
+  text-align: left;
+  display: block;
+  padding: 6px 0 10px;
+}
+.card small {
+  display: block;
+  margin-top: 10px;
+}
+input,
+select,
+textarea {
+  background: #fffdf6;
+  border: 1px solid #adb4a3;
+  border-radius: 4px;
+  padding: 9px;
+  color: #263b30;
+  max-width: 100%;
+}
+label {
+  display: grid;
+  gap: 4px;
+  font-size: 13px;
+}
+.tools label:has(input[type="checkbox"]) {
+  display: inline-block;
+}
+form {
+  display: grid;
+  gap: 10px;
+  max-width: 540px;
+  margin: 16px 0;
+}
+.detail {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4vw;
+  margin: 22px auto;
+}
+.receipt {
+  max-width: 650px;
+  background: #f0eee2;
+  padding: 15px 20px;
+  margin: 12px 0;
+}
+.receipt p,
+.notice {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+}
+.notice {
+  background: #e8e8ce;
+  padding: 9px 5vw;
+  align-items: center;
+}
+.line,
+details {
+  padding: 14px 0;
+}
+summary {
+  cursor: pointer;
+  font-weight: bold;
+}
+.editor {
+  padding: 20px;
+  background: #eeeee1;
+}
+dl {
+  display: grid;
+  grid-template-columns: minmax(90px, auto) 1fr;
+  gap: 5px;
+}
+dd {
+  overflow-wrap: anywhere;
+}
+footer {
+  background: #233b30;
+  color: #eee6cb;
+}
+footer a {
+  color: inherit;
+}
+@media (max-width: 650px) {
+  .detail {
+    grid-template-columns: 1fr;
+  }
+  .hero {
+    padding: 32px 20px;
+  }
+  .tools {
+    gap: 6px;
+  }
+  .grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+  }
+  .card .title {
+    font-size: 18px;
+  }
+}
